@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { AuthProvider } from './contexts/AuthContext';
+import { AuthProvider, useAuth } from './contexts/AuthContext';
 import { TodoProvider } from './contexts/TodoContext';
 import { ThemeProvider } from './contexts/ThemeContext';
 import { AuthWrapper } from './components/AuthWrapper';
@@ -8,7 +8,6 @@ import { Sidebar } from './components/layout/Sidebar';
 import { Dashboard } from './components/dashboard/Dashboard';
 import { TaskList } from './components/tasks/TaskList';
 import { CalendarView } from './components/calendar/CalendarView';
-import { useAuth } from './contexts/AuthContext';
 
 const MainApp: React.FC = () => {
   const { user } = useAuth();
